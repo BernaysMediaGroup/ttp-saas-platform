@@ -1,0 +1,22 @@
+{
+  "name": "ttp-saas-platform",
+  "version": "1.0.0",
+  "description": "B2B SaaS Platform for Legal Process Serving",
+  "private": true,
+  "scripts": {
+    "setup": "node setup-test-data.js",
+    "setup:windows": "setup-test-data.bat",
+    "setup:powershell": "powershell -ExecutionPolicy RemoteSigned -File setup-test-data.ps1",
+    "dev:web": "cd web && npm run dev",
+    "build:web": "cd web && npm run build",
+    "build:mobile": "cd mobile/ProcessServerApp && npm run build",
+    "install:all": "npm install && cd web && npm install && cd ../mobile/ProcessServerApp && npm install"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
